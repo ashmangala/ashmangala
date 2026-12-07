@@ -2,7 +2,8 @@
 
 Full Stack Builder
 
-CEO [Astra Phox](https://github.com/astraphox) | Backend and Security
+CEO [Astraphox](https://github.com/astraphox)
+Building Phox - The Communication Powerhouse Of Africa.
 
 DM for Collab | Kitwe, Zambia
 
